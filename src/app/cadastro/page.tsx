@@ -1,0 +1,30 @@
+'use client'
+import Image from "next/image";
+import styles from "./page.module.css";
+import Text from "../components/Text";
+import Text2 from "../components/Text2";
+import { useState } from "react";
+
+
+export default function Cadastro() {
+    const [m , setM] = useState(0)
+
+
+  return (
+    <>
+    <h1>Helloworld</h1>
+    {
+        m == 0? <>
+        <Text></Text>
+    </> : <>
+        <Text2></Text2>
+    </>
+}
+        <button onClick={(e)  => {
+            m == 0 ? setM(1) : setM(0);
+            console.log(m)
+
+        }}>mudar</button>
+    </>
+  );
+}
